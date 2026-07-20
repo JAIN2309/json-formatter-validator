@@ -2,6 +2,8 @@
 
 JSON Formatter & Validator is a production-grade, responsive developer utility built using **Flutter (Material 3)**. The application adopts a clean separation of concerns architectural model (Models, Services, Widgets, Screens) to validate, clean, format, and minify JSON inputs.
 
+### 🌐 [Live Demo Web App](https://jain2309.github.io/json-formatter-validator/) | 📂 [GitHub Repository](https://github.com/JAIN2309/json-formatter-validator)
+
 ---
 
 ## 🌟 Key Features
