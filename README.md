@@ -1,6 +1,6 @@
 # 🌐 JSON Formatter & Validator
 
-JSON Formatter & Validator is a production-grade, responsive developer utility built using **Flutter (Material 3)**. The application adopts a clean separation of concerns architectural model (Models, Services, Widgets, Screens) to validate, clean, format, and minify JSON inputs.
+JSON Formatter & Validator is a production-grade, highly polished, and responsive developer utility built using **Flutter (Material 3)**. The application adopts a clean separation of concerns architectural model (Models, Services, Widgets, Screens) to validate, clean, format, and minify JSON inputs.
 
 ### 🌐 [Live Demo Web App](https://jain2309.github.io/json-formatter-validator/) | 📂 [GitHub Repository](https://github.com/JAIN2309/json-formatter-validator)
 
@@ -22,7 +22,7 @@ JSON Formatter & Validator is a production-grade, responsive developer utility b
 
 ---
 
-## 🏗️ Separation of Concerns (Architecture)
+## 🏗️ Architectural Blueprint
 
 ```
 json_formatter_validator_app/
@@ -73,28 +73,3 @@ Verify editor components, banner alerts, and formatter layouts:
 ```bash
 flutter test
 ```
-
----
-
-## 🌐 Deploy to GitHub Pages
-
-### Manual Build & Push
-1. Compile the production-ready static web bundle matching your repository name:
-   ```bash
-   flutter build web --base-href "/json-formatter-validator/" --release
-   ```
-2. Navigate to the compiled build directory:
-   ```bash
-   cd build/web
-   ```
-3. Initialize Git locally and push the static files to the repository's `gh-pages` branch:
-   ```bash
-   git init
-   git remote add origin https://github.com/JAIN2309/json-formatter-validator.git
-   git add .
-   git commit -m "deploy: update release build"
-   git push -f origin master:gh-pages
-   ```
-   
-Your application will be live at:
-**`https://JAIN2309.github.io/json-formatter-validator/`**
